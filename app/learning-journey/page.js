@@ -159,7 +159,7 @@ export default async function LearningJourneyPage({ searchParams }) {
           {visibleLogs.length === 0 ? (
             <JourneyEmptyState hasFilters={Boolean(query || activeTopic || dateFrom || dateTo)} />
           ) : (
-            <div className="max-h-[calc(100vh-10rem)] min-h-82 overflow-y-auto overscroll-contain pr-1 sm:max-h-[calc(100vh-10rem)]">
+            <div>
               <ul className="space-y-4">
                 {visibleLogs.map((log, index) => {
                 const previousLog = visibleLogs[index - 1];
